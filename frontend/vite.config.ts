@@ -8,7 +8,7 @@ export default defineConfig({
     proxy: {
       // Proxy API calls to the app service
     '/api': {
-      target: process.env.SERVER_HTTPS || process.env.SERVER_HTTP,
+      target: process.env.LEDGER_HTTPS || process.env.LEDGER_HTTP,
       changeOrigin: true,
       secure: false   // dev only: accept the self-signed dev certificate
     }

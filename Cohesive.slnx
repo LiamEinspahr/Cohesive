@@ -1,6 +1,6 @@
 <Solution>
   <Project Path="Cohesive.AppHost/Cohesive.AppHost.csproj" />
-  <Project Path="Cohesive.Server/Cohesive.Server.csproj" />
+  <Project Path="Cohesive.Ledger/Cohesive.Ledger.csproj" />
   <Project Path="Cohesive.ServiceDefaults/Cohesive.ServiceDefaults.csproj" />
   <Project Path="frontend/frontend.esproj">
     <Build />

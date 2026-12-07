@@ -1,13 +1,13 @@
 var builder = DistributedApplication.CreateBuilder(args);
 
-var server = builder.AddDotnetProject("server", "../Cohesive.Server/Cohesive.Server.csproj")
+var ledger = builder.AddDotnetProject("ledger", "../Cohesive.Ledger/Cohesive.Ledger.csproj")
     .WithHttpHealthCheck("/health")
     .WithExternalHttpEndpoints();
 
 var webfrontend = builder.AddViteApp("webfrontend", "../frontend")
-    .WithReference(server)
-    .WaitFor(server);
+    .WithReference(ledger)
+    .WaitFor(ledger);
 
-server.PublishWithContainerFiles(webfrontend, "wwwroot");
+ledger.PublishWithContainerFiles(webfrontend, "wwwroot");
 
 builder.Build().Run();
