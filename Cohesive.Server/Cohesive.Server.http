@@ -1,6 +1,6 @@
-@Server_HostAddress = http://localhost:5453
+@Server_HostAddress = http://localhost:7366
 
-GET {{Server_HostAddress}}/api/weatherforecast/
+GET {{Server_HostAddress}}/health
 Accept: application/json
 
 ###
