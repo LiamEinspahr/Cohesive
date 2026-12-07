@@ -1,4 +1,4 @@
-@Server_HostAddress = http://localhost:7366
+@Server_HostAddress = https://localhost:7366
 
 GET {{Server_HostAddress}}/health
 Accept: application/json
