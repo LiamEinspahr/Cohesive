@@ -7,10 +7,11 @@ export default defineConfig({
   server: {
     proxy: {
       // Proxy API calls to the app service
-      '/api': {
-        target: process.env.SERVER_HTTPS || process.env.SERVER_HTTP,
-        changeOrigin: true
-      }
+    '/api': {
+      target: process.env.SERVER_HTTPS || process.env.SERVER_HTTP,
+      changeOrigin: true,
+      secure: false   // dev only: accept the self-signed dev certificate
+    }
     }
   }
 });
